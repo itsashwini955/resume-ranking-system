@@ -1,0 +1,244 @@
+/* Wrapper */
+.results-wrapper {
+  display: flex;
+  height: 100vh;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #f9fafb;
+  color: #111827;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 240px;
+  background: #1f2937; /* dark navy */
+  color: white;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar .logo {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.sidebar-menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar-menu li {
+  padding: 12px 16px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.sidebar-menu li:hover {
+  background: #374151;
+}
+
+.sidebar-menu li.active {
+  background: #2563eb;
+  color: white;
+}
+
+/* Main */
+.main-content {
+  flex: 1;
+  padding: 20px;
+  background: #f3f4f6;
+  overflow-y: auto;
+}
+
+/* Top Navbar */
+.top-navbar {
+  background: white;
+  padding: 15px 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.top-navbar h1 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+  color: #111827;
+}
+
+/* Profile Section */
+.profile-section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.profile-name {
+  font-weight: 500;
+  font-size: 14px;
+  color: #374151;
+}
+
+.profile-pic {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 2px solid #2563eb;
+}
+
+/* Download Buttons */
+.download-buttons {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.download-buttons button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.download-buttons button:hover {
+  background: #1d4ed8;
+}
+
+/* Results Container */
+.results-container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Dropdown Card */
+.dropdown-card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  transition: transform 0.2s ease;
+}
+
+.dropdown-card:hover {
+  transform: translateY(-2px);
+}
+
+/* Header */
+.dropdown-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 20px;
+  cursor: pointer;
+  background: #f9fafb;
+}
+
+.rank-badge {
+  background: #2563eb;
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+.score-circle {
+  width: 45px; 
+  height: 45px;
+  font-size: 14px; 
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 600;
+  color: white;
+}
+
+.score-green {
+  background: #16a34a;
+}
+
+.score-red {
+  background: #dc2626;
+}
+
+.dropdown-icon {
+  font-size: 18px;
+  color: #374151;
+}
+
+/* Body */
+.dropdown-body {
+  padding: 15px 20px;
+  border-top: 1px solid #e5e7eb;
+  background: white;
+}
+
+.summary {
+  position: relative;
+  font-size: 14px;
+  color: #4b5563;
+  padding: 2.5rem 1rem 1rem 1rem;
+  margin-bottom: 15px;
+  line-height: 1.5;
+  border-radius: 8px;
+  background-color: #f9fafb;
+  border: 1px solid #e5e7eb;
+}
+
+/* Title for resume snapshot */
+.summary::before {
+  content: "Resume Snapshot";
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #374151;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* Skills */
+.skills-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.skill-tag {
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.skill-tag.match {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.skill-tag.missing {
+  background: #fee2e2;
+  color: #b91c1c;
+}
